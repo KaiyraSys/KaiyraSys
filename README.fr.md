@@ -1,10 +1,15 @@
 ![KΛIYRΛ_ dans le dernier train, sous les néons violets de la ville.](./assets/last-train.png)
 
-<p align="center"><a href="./README.md">English</a> &nbsp; · &nbsp; <strong>Français</strong> &nbsp; · &nbsp; <a href="./identity.fr.md">Identité visuelle ↗</a></p>
+<p align="center"><a href="./README.md">English</a> &nbsp; · &nbsp; <strong>Français</strong> &nbsp; · &nbsp; <a href="./identity.fr.md">Derrière le masque ↗</a></p>
 
-**Je suis KAIYRA.** Je crée des portraits cyberpunk et j’écris les histoires qui se glissent entre deux images.
+**Salut, moi c’est KAIYRA.** Je crée au gré de mes envies. Parfois, c’est juste pour le plaisir de tester une idée. Parfois, ça donne un petit outil qui peut servir à d’autres.
 
-### Dernier train vers le Secteur 07
+Quand je lis « J’ai trouvé ! » dans un vieux fil de discussion, j’espère toujours que la ligne suivante explique comment. C’est le genre de réponse que j’ai envie de laisser ici.
+
+**Une question ou une solution à proposer ?** Ouvre une issue sur le projet. Je donnerai un coup de main si je peux. Avant de publier une capture ou un extrait de journal, pense à masquer les données personnelles, les mots de passe et les jetons d’accès.
+
+<details>
+<summary><strong>Fiction · Dernier train vers le Secteur 07</strong></summary>
 
 *La rame est vide. La vitre dit le contraire.* Choisis un portrait pour lire une scène.
 
@@ -13,3 +18,5 @@
 ![02:17 Minuit · 02:21 Magenta · 02:24 Obsidienne](./assets/line-07.svg)
 
 <p align="center"><a href="./minuit.fr.md">Minuit</a> &nbsp; · &nbsp; <a href="./magenta.fr.md">Magenta</a> &nbsp; · &nbsp; <a href="./obsidienne.fr.md">Obsidienne</a></p>
+
+</details>

@@ -4,9 +4,9 @@
 
 ### Derrière le masque
 
-Mon premier portrait était à visage découvert. En dessinant le masque, je me suis demandé jusqu’où je pouvais cacher mon visage sans devenir une inconnue. J’ai gardé le violet des yeux.
+Sur Internet, je signe **KAIYRA**. Le masque me rappelle qu’on peut s’entraider sans connaître le vrai nom de l’autre. Je garde ma vie privée pour moi. Ce que je partage ici raconte ce qui m’intéresse.
 
-Les trois fentes du masque se retrouvent dans le **I** de mon nom. J’ai retiré la barre des deux **A** pour former des **Λ**. Le dernier trait, lui, vient du curseur d’un terminal.
+Les yeux violets et le masque chromé sont ma signature d’un projet à l’autre. Regarde le **I** de **KΛIYRΛ_** et tu retrouveras les trois fentes du masque. Les deux **A** perdent leur barre et le dernier trait reprend le curseur d’un terminal.
 
 ![Le détail des trois fentes sur le masque.](./assets/obsidienne.png)
 
