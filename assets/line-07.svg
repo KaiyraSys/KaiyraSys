@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="147" viewBox="0 0 1200 147" role="img">
+<title>02:17 Minuit · 02:21 Magenta · 02:24 Obsidienne</title>
+<defs><linearGradient id="glass" x1="0" x2="1" y1="0" y2="0"><stop stop-color="#08131e"/><stop offset=".5" stop-color="#180f21"/><stop offset="1" stop-color="#0d0b13"/></linearGradient><linearGradient id="line" gradientUnits="userSpaceOnUse" x1="180" y1="0" x2="1020" y2="0"><stop stop-color="#62d9fd"/><stop offset=".45" stop-color="#ac76ff"/><stop offset=".55" stop-color="#ff75bc"/><stop offset="1" stop-color="#d9cfe9"/></linearGradient></defs>
+<style>
+text {font-family: ui-monospace, 'Cascadia Mono', 'SFMono-Regular', Consolas, monospace; text-anchor:middle}
+@keyframes travel{0%,9%{transform:translateX(0)}40%,54%{transform:translateX(400px)}85%,100%{transform:translateX(800px)}}
+@keyframes shimmer{0%,100%{opacity:0}4%,94%{opacity:1}}
+.train{animation:travel 10s cubic-bezier(.44,.02,.46,.99) infinite,shimmer 10s linear infinite}
+@media (prefers-reduced-motion:reduce){.train{animation:none}}
+</style>
+<rect width="1200" height="147" rx="8" fill="url(#glass)"/>
+<path d="M25 29H1175" stroke="url(#line)" stroke-width="2" opacity=".3"/>
+<path d="M200 29H1000" stroke="url(#line)" stroke-width="3"/>
+<g transform="translate(200 0)">
+<circle cy="29" r="13" fill="#100f1c" stroke="#7ddffc" stroke-width="3"/><circle cy="29" r="5" fill="#7ddffc"/>
+<text y="88" fill="#f3f0ff" font-size="39" font-weight="bold" letter-spacing="3.5">MINUIT</text>
+<text y="126" fill="#7ddffc" font-size="29" letter-spacing="2.5">02:17</text></g>
+<g transform="translate(600 0)">
+<circle cy="29" r="13" fill="#100f1c" stroke="#ff8dca" stroke-width="3"/><circle cy="29" r="5" fill="#ff8dca"/>
+<text y="88" fill="#f3f0ff" font-size="39" font-weight="bold" letter-spacing="3.5">MAGENTA</text>
+<text y="126" fill="#ff8dca" font-size="29" letter-spacing="2.5">02:21</text></g>
+<g transform="translate(1000 0)">
+<circle cy="29" r="13" fill="#100f1c" stroke="#d7c9fa" stroke-width="3"/><circle cy="29" r="5" fill="#d7c9fa"/>
+<text y="88" fill="#f3f0ff" font-size="39" font-weight="bold" letter-spacing="3.5">OBSIDIENNE</text>
+<text y="126" fill="#d7c9fa" font-size="29" letter-spacing="2.5">02:24</text></g>
+<g class="train"><circle cx="200" cy="29" r="24" fill="#e1caff" opacity=".09"/><circle cx="200" cy="29" r="14" fill="#e1caff" opacity=".25"/><circle cx="200" cy="29" r="8" fill="white"/></g>
+</svg>
